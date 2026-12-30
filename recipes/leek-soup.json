@@ -1,0 +1,12 @@
+{
+  "title": "Leek and potato soup",
+  "serves": 6,
+  "ingredients": [
+    { "name": "leeks", "quantity": 500, "unit": "g" },
+    { "name": "potatoes", "quantity": 400, "unit": "g" },
+    { "name": "stock", "quantity": 1.2, "unit": "l" },
+    { "name": "butter", "quantity": 2, "unit": "tbsp" },
+    { "name": "bay leaves", "quantity": 2 },
+    { "name": "salt", "note": "to taste" }
+  ]
+}
